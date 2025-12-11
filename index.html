@@ -9,7 +9,7 @@
 
 <body>
 
-    <nav class="navbar">
+    <nav class="navbar" id="navLinks">
         <ul class="nav-links">
             <li><a href="#">Home</a></li>
             <li><a href="#">Order</a></li>
@@ -20,7 +20,7 @@
         </ul>
 
 
-        <div class="menu-icon">
+        <div class="menu-icon" id="menuBtn">
             <div class="line"></div>
             <div class="line"></div>
             <div class="line"></div>
@@ -64,6 +64,14 @@
         </div>
 
     </section>
+    <script>
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.querySelector(".nav-links"); // FIXED
+
+    menuBtn.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+    });
+</script>
 
 </body>
 </html>
